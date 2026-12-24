@@ -128,11 +128,10 @@ body.lang-vi [data-en],body.lang-en [data-vi]{display:none!important}
  .hero-figure img{height:340px}
  .section{grid-template-columns:1fr;gap:12px;padding:58px 0}
  .section-content{grid-template-columns:1fr}
- .section-figure img{height:320px}
- .map-frame{height:300px}
+ .section-figure img{height:320px}\n .map-frame{height:300px}
 }
 @media(max-width:760px){
- .formation-steps{grid-template-columns:1fr;gap:14px}
+ .formation-steps{grid-template-columns:1fr !important;gap:14px}
  .formation-step{padding:18px 19px}
  .formation-step strong{font-size:1.12rem}
  .formation-step h4{font-size:.94rem;line-height:1.55}
@@ -150,14 +149,39 @@ body.lang-vi [data-en],body.lang-en [data-vi]{display:none!important}
  .facts{grid-template-columns:1fr}
  .fact{padding:16px 18px}
  .section{padding:48px 0}
- .section-figure img{height:280px}
- .map-frame{height:270px}
+ .section-figure img{height:280px}\n .map-frame{height:270px}
  .gallery .owner-caption{font-size:8px;letter-spacing:-.035em}
  .cards,.gallery,.sources{grid-template-columns:1fr}
  .gallery img{height:300px}
  p{font-size:.94rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* FINAL MOBILE/TABLET OVERRIDE: keep chronology cards readable */
+@media screen and (max-width: 1100px) {
+  .formation-panel {
+    width: 100%;
+    min-width: 0;
+  }
+  .formation-steps {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 14px !important;
+    width: 100%;
+  }
+  .formation-step {
+    width: 100%;
+    min-width: 0;
+    padding: 18px 19px;
+  }
+  .formation-step p {
+    font-size: 0.92rem;
+    line-height: 1.8;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+}
+
 </style>
 </head>
 <body class="lang-vi">
