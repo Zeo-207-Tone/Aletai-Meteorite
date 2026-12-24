@@ -1,68 +1,330 @@
 <!doctype html>
 <html lang="vi">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Aletai Meteorite — bảo tàng số song ngữ về thiên thạch sắt Aletai, Tân Cương, Trung Quốc.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sericho Pallasite — hồ sơ bảo tàng số song ngữ về thiên thạch đá–sắt được tìm thấy tại Kenya.">
 <meta name="theme-color" content="#202326">
-<title>ALETAI — Digital Meteorite Museum</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<title>SERICHO — Digital Meteorite Museum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#202326;--ink2:#292d30;--paper:#f1efe9;--paper2:#e7e4dc;--white:#faf9f5;--text:#292b2b;--muted:#777970;--gold:#b58a55;--gold2:#d4b17d;--line:#d5d1c8;--darkline:#ffffff25;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--mono:'DM Mono',monospace;--max:1180px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--text);font:16px/1.7 var(--sans)}a{color:inherit}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.mono{font:500 .7rem var(--mono);letter-spacing:.13em;text-transform:uppercase}.muted{color:var(--muted)}
-.topbar{height:74px;position:sticky;top:0;z-index:20;background:#202326ed;color:var(--white);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff20}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{font:600 1.25rem var(--serif);letter-spacing:.13em;text-decoration:none;color:var(--white)}.brand b{color:var(--gold2);font-weight:600}.navlinks{display:flex;align-items:center;gap:21px}.navlinks a{font-size:.78rem;color:#e0ded7;text-decoration:none}.navlinks a:hover{color:var(--gold2)}.navtools{display:flex;gap:8px;align-items:center}.lang,.menu{border:1px solid #ffffff45;background:transparent;color:white;padding:8px 12px;cursor:pointer;font-size:.75rem}.menu{display:none}
-.hero{background:var(--ink);color:var(--white);min-height:640px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:44px;padding:70px 0 78px;overflow:hidden;position:relative}.hero:after{content:'';position:absolute;width:620px;height:620px;border:1px solid #d4b17d20;border-radius:50%;right:-100px;top:10px;box-shadow:0 0 0 55px #d4b17d08,0 0 0 110px #d4b17d05;pointer-events:none}.hero-copy{position:relative;z-index:1}.eyebrow{color:var(--gold2);display:flex;align-items:center;gap:12px;margin-bottom:20px}.eyebrow:before{content:'';width:38px;height:1px;background:var(--gold2)}h1{font:600 clamp(3.8rem,8vw,7.2rem)/.91 var(--serif);letter-spacing:-.045em;margin:0 0 24px}h1 span{display:block;color:var(--gold2);font-style:italic}.hero-lead{font-size:1.05rem;color:#d2d0c8;max-width:560px}.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px}.hero-meta strong{display:block;color:var(--gold2);font:1.35rem var(--mono)}.hero-meta small{display:block;color:#b6b5ae;font-size:.67rem;letter-spacing:.08em;text-transform:uppercase}.hero-photo{position:relative;z-index:1}.hero-photo img{width:100%;height:480px;object-fit:cover;object-position:center 40%;display:block;filter:saturate(.78);border:1px solid #ffffff30;box-shadow:22px 22px 0 #b58a5526}.photo-caption{color:#bdbbb3;font-size:.68rem;margin-top:13px;display:flex;justify-content:space-between;gap:14px}.photo-caption a{color:var(--gold2)}
-.section{padding:94px 0}.section.light{background:var(--paper)}.section.white{background:var(--white)}.section.dark{background:var(--ink);color:var(--white)}.section-head{display:grid;grid-template-columns:.55fr 1.45fr;gap:40px;margin-bottom:42px}.section-no{color:var(--gold);padding-top:9px}.dark .section-no{color:var(--gold2)}h2{font:500 clamp(2.2rem,4.5vw,4rem)/1.08 var(--serif);letter-spacing:-.025em;margin:0 0 16px}h2 em{color:var(--gold);font-style:normal}.dark h2 em{color:var(--gold2)}.intro{max-width:720px;color:#686b66;margin:0}.dark .intro{color:#c2c0b8}.facts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--line);gap:1px}.fact{background:var(--white);padding:24px}.fact strong{display:block;font:1.8rem var(--mono);color:#916c3e}.fact span{font-size:.77rem;color:#70736c}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.photo-card{margin:0}.photo-card img{width:100%;height:400px;object-fit:cover;display:block}.photo-card figcaption{font-size:.72rem;color:var(--muted);padding-top:10px}.photo-card figcaption a{color:#87663f}.story{max-width:600px}.story p{color:#62665f}.timeline{border-left:1px solid var(--gold);margin:26px 0 0 8px;padding-left:26px}.event{position:relative;padding:0 0 24px}.event:before{content:'';position:absolute;left:-31px;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #b58a5520}.event time{font: .76rem var(--mono);color:#916c3e}.event p{margin:4px 0 0;color:#666a63;font-size:.9rem}
-.map-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;align-items:stretch}.map-copy{background:var(--ink);color:var(--white);padding:30px}.map-copy p{color:#c5c3bb}.coords{font: .9rem var(--mono);color:var(--gold2);margin:20px 0}.map-frame{min-height:360px;border:0;width:100%;height:100%;background:#dedbd2}.map-note{font-size:.75rem;color:#777970;margin-top:12px}
-.science-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.science-card{background:var(--white);border:1px solid var(--line);padding:24px;min-height:190px}.science-card .tag{color:#9b7648;font: .68rem var(--mono);letter-spacing:.1em}.science-card h3{font:600 1.1rem var(--sans);margin:12px 0 8px}.science-card p{color:#6d7069;font-size:.9rem;margin:0}.pattern-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.pattern-img{width:100%;display:block;max-height:430px;object-fit:cover;border:1px solid #d8d4cb}.dark .pattern-img{border-color:#ffffff30}.disclaimer{font-size:.75rem;color:#777970;margin-top:10px}.dark .disclaimer{color:#bdbbb3}.phase-diagram{background:#292e30;border:1px solid #ffffff25;padding:24px;color:white}.phase-diagram svg{width:100%;height:auto;display:block}.phase-labels{display:flex;justify-content:space-between;gap:10px;font-size:.75rem;color:#c8c5bc;margin-top:12px}.phase-labels b{color:var(--gold2)}
-.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.why{padding:28px;border:1px solid #ffffff30;background:#ffffff08}.why .num{color:var(--gold2);font: .8rem var(--mono)}.why h3{font:600 1.15rem var(--sans);margin:10px 0}.why p{color:#c3c1b9;margin:0;font-size:.9rem}.sources{display:grid;grid-template-columns:1fr 1fr;gap:14px}.source{padding:20px;background:var(--white);border:1px solid var(--line)}.source small{display:block;color:#9b7648;font: .67rem var(--mono);letter-spacing:.1em;margin-bottom:8px}.source a{font-weight:700;text-decoration-thickness:1px;text-underline-offset:3px}.source p{color:#73766f;font-size:.82rem;margin:7px 0 0}.credits{font-size:.76rem;color:#74776f;margin-top:25px}.credits a{color:#89663e}.footer{background:#191c1e;color:#bcbab2;padding:35px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer .brand{display:inline-block;margin-bottom:8px}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}.pill{display:inline-block;padding:5px 9px;border:1px solid #b58a5570;color:#916c3e;font-size:.67rem;letter-spacing:.08em;text-transform:uppercase}.dark .pill{color:var(--gold2);border-color:#d4b17d70}
-body.en [data-vi]{display:none!important}body:not(.en) [data-en]{display:none!important}
-@media(max-width:900px){.navlinks{display:none;position:absolute;top:74px;left:0;right:0;background:#202326;padding:18px 24px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid #ffffff30}.navlinks.open{display:flex}.menu{display:inline-block}.hero{grid-template-columns:1fr;padding:58px 0;gap:34px}.hero-photo{max-width:620px}.hero-photo img{height:400px}.section-head{grid-template-columns:1fr;gap:12px}.map-layout,.pattern-layout{grid-template-columns:1fr}.map-frame{height:360px}.science-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.wrap{width:calc(100% - 34px)}.topbar{height:64px}.navlinks{top:64px}.brand{font-size:1.1rem}.hero{padding:40px 0 50px;min-height:auto}.hero:after{width:360px;height:360px;right:-200px}.hero-photo img{height:320px;box-shadow:12px 12px 0 #b58a5526}h1{font-size:clamp(3.3rem,16vw,5.2rem)}.hero-meta{gap:18px}.hero-meta strong{font-size:1.1rem}.section{padding:68px 0}.facts{grid-template-columns:1fr 1fr}.fact{padding:17px}.fact strong{font-size:1.35rem}.split,.why-grid,.sources{grid-template-columns:1fr}.photo-card img{height:290px}.science-grid{grid-template-columns:1fr}.map-copy{padding:23px}.map-frame{height:300px}.phase-diagram{padding:14px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}
-.history-image {
-  width: 100%;
-  height: 400px;
-  object-fit: contain;
-  display: block;
-  background: #292d30;
+:root{
+  --ink:#202326;--ink2:#292d30;--panel:#252a2c;--paper:#f1efe9;
+  --white:#faf9f5;--text:#eeeae2;--muted:#b9bfbe;--gold:#b58a55;
+  --gold2:#d4b17d;--line:#ffffff25;--serif:'Playfair Display',Georgia,serif;
+  --sans:'Be Vietnam Pro','Segoe UI',Arial,sans-serif;--mono:'DM Mono',Consolas,monospace;
+  --max:1160px
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  margin:0;background:var(--ink);color:var(--text);
+  font:400 16px/1.75 var(--sans);letter-spacing:normal;word-spacing:normal;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  font-kerning:normal;overflow-wrap:break-word;word-break:normal
+}
+img{max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit}
+.wrap{width:min(var(--max),calc(100% - 48px));margin:0 auto}
+.mono{font:500 .72rem/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.topbar{position:sticky;top:0;z-index:20;background:#191c1eee;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{font:600 1.25rem var(--serif);letter-spacing:.13em;text-decoration:none;color:var(--white)}
+.brand span{color:var(--gold2)}
+.navlinks{display:flex;align-items:center;gap:22px}
+.navlinks a{font-size:.76rem;color:#dedbd4;text-decoration:none;letter-spacing:.04em}
+.navlinks a:hover{color:var(--gold2)}
+.navtools{display:flex;gap:8px;align-items:center}
+.lang,.menu{border:1px solid #ffffff50;background:transparent;color:white;padding:9px 12px;cursor:pointer;font-size:.76rem}
+.menu{display:none}
+.hero{padding:72px 0 66px;display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+.eyebrow{color:var(--gold2);margin-bottom:18px}
+.eyebrow:before{content:"";display:inline-block;width:34px;height:1px;background:var(--gold2);vertical-align:middle;margin-right:12px}
+h1{font:600 clamp(3.3rem,7vw,6.4rem)/1.02 var(--serif);letter-spacing:-.035em;margin:0 0 22px}
+h1 span{display:block;color:var(--gold2);font-style:italic}
+.lead{font-size:1.04rem;line-height:1.85;color:#d0d2ce;max-width:600px;margin:0}
+.hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:30px}
+.hero-meta strong{display:block;color:var(--gold2);font:500 1.35rem var(--mono);letter-spacing:0}
+.hero-meta small{display:block;color:#b9b9b1;font-size:.69rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.5}
+.hero-figure{margin:0;border:1px solid #ffffff35;background:#171a1b;padding:12px}
+.hero-figure img{display:block;width:100%;height:390px;object-fit:contain;background:#171a1b}
+.hero-figure figcaption{font-size:.72rem;color:#bfc0bb;padding:10px 3px 0;line-height:1.6}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#525657;border:1px solid #525657;margin:0 0 10px}
+.fact{background:var(--ink);padding:22px 24px}
+.fact strong{display:block;font:500 1.65rem/1.25 var(--mono);color:var(--gold2);letter-spacing:0}
+.fact span{display:block;font-size:.72rem;color:#c3c3bc;letter-spacing:.035em;text-transform:uppercase;margin-top:7px;line-height:1.6}
+.fact:last-child strong{font:500 1.65rem/1.25 var(--serif)}
+.section{padding:78px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:210px minmax(0,1fr);gap:42px}
+.section-no{color:var(--gold2);padding-top:8px}
+h2{font:500 clamp(2rem,4vw,3.45rem)/1.15 var(--serif);letter-spacing:-.02em;margin:0 0 20px}
+h2 em{color:var(--gold2);font-style:normal}
+h3{font:600 1.08rem/1.45 var(--sans);margin:0 0 9px;color:var(--gold2)}
+p{margin:0 0 16px;color:#c9cdca;line-height:1.85}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.card{background:var(--panel);border:1px solid var(--line);padding:23px;min-width:0}
+.card p{font-size:.92rem;margin:0}
+.section-content{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(230px,.92fr);gap:24px;align-items:start;min-width:0}
+.section-text{min-width:0}
+.section-figure{margin:5px 0 0;min-width:0;padding:10px;border:1px solid var(--line);background:#191c1e}
+.section-figure img{display:block;width:100%;height:310px;object-fit:contain;background:#171a1b}
+.section-figure figcaption{padding:9px 2px 1px;color:#e2d8c8;font-size:.76rem;line-height:1.55}
+.map-card{margin:5px 0 0;min-width:0;border:1px solid var(--line);background:#191c1e;padding:10px}
+.map-frame{display:block;width:100%;height:310px;border:0;background:#33383a}
+.map-details{padding:14px 4px 3px}
+.map-coordinate{font:500 .88rem/1.7 var(--mono);letter-spacing:.06em;color:var(--gold2);margin-bottom:10px}
+.map-details p{font-size:.78rem;line-height:1.7;margin:0 0 10px;color:#c2c6c4}
+.map-details small{display:block;color:#929b99;font-size:.68rem;line-height:1.6;margin-top:8px}
+.map-actions{display:flex;flex-wrap:wrap;gap:10px 18px}
+.map-actions a{color:var(--gold2);font-size:.75rem;text-decoration:none;border-bottom:1px solid #d4b17d60;padding-bottom:2px}
+
+.gallery .owner-caption{display:block;white-space:nowrap;overflow:visible;font-size:clamp(8px,1.65vw,11px);letter-spacing:-.025em;line-height:1.55}
+.gallery .owner-caption + .owner-caption{margin-top:2px}
+sub{font-size:.72em;vertical-align:-.22em;line-height:0}
+.timeline{border-left:1px solid var(--gold);margin:25px 0 20px 7px;padding-left:25px}
+.event{position:relative;margin:0 0 25px}
+.event:before{content:"";position:absolute;left:-31px;top:9px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px #b58a5522}
+.event time{font:500 .76rem var(--mono);color:var(--gold2);letter-spacing:.04em}
+.event p{margin:5px 0 0}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.gallery figure{margin:0;min-width:0;border:1px solid var(--line);background:#191c1e;padding:12px}
+.gallery img{width:100%;height:340px;object-fit:contain;display:block;background:#171a1b}
+.gallery figcaption{padding:12px 4px 3px;color:#e2d8c8;font-size:.82rem;line-height:1.65}
+.gallery .owner-caption{color:var(--gold2)}
+.note{font-size:.84rem;color:#aeb4b2;margin-top:16px}
+.sources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.source{padding:19px;background:var(--panel);border:1px solid var(--line);min-width:0}
+.source small{display:block;color:var(--gold2);font:500 .67rem var(--mono);letter-spacing:.1em;margin-bottom:8px}
+.source a{font-weight:600;text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+.source p{font-size:.82rem;margin:8px 0 0}
+.footer{background:#191c1e;padding:32px 0;color:#c7c5bd;text-align:center;font-size:.76rem;letter-spacing:.04em}
+.footer span{color:var(--gold2)}
+body.lang-vi [data-en],body.lang-en [data-vi]{display:none!important}
+
+/* Early Solar System / formation age panel */
+.formation-panel{
+ grid-column:1/-1;margin-top:26px;padding:25px 26px 22px;
+ border:1px solid #ffffff35;background:linear-gradient(135deg,#292d30,#202326);
+ min-width:0
+}
+.formation-kicker{font:500 .68rem var(--mono);letter-spacing:.13em;color:var(--gold2);text-transform:uppercase}
+.formation-panel h3{font:500 clamp(1.55rem,3vw,2.25rem)/1.2 var(--serif);color:var(--white);margin:9px 0 10px}
+.formation-intro{max-width:900px;color:#c9cdca;font-size:.9rem;line-height:1.8;margin:0 0 20px}
+.formation-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.formation-step{border-left:1px solid var(--gold);background:#ffffff08;padding:15px 16px;min-width:0}
+.formation-step strong{display:block;font:500 1.18rem/1.4 var(--mono);color:var(--gold2);letter-spacing:0}
+.formation-step h4{font:600 .85rem/1.5 var(--sans);color:#eeeae2;margin:6px 0}
+.formation-step p{font-size:.79rem;line-height:1.7;margin:0;color:#bec4c2}
+.formation-caveat{border-top:1px solid #ffffff25;padding-top:14px;margin:17px 0 0;color:#aeb6b4;font-size:.75rem;line-height:1.75}
+.formation-caveat a{color:var(--gold2);text-decoration-thickness:1px;text-underline-offset:3px}
+
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;left:0;right:0;top:72px;background:#191c1e;padding:18px 24px 22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+ .navlinks.open{display:flex}.menu{display:inline-block}
+ .hero{grid-template-columns:1fr;gap:28px;padding:52px 0}
+ .hero-figure img{height:340px}
+ .section{grid-template-columns:1fr;gap:12px;padding:58px 0}
+ .section-content{grid-template-columns:1fr}
+ .section-figure img{height:320px}\n .map-frame{height:300px}
+}
+@media(max-width:600px){
+ .wrap{width:calc(100% - 34px)}
+ .nav{min-height:64px}.navlinks{top:64px}
+ .brand{font-size:1.08rem}
+ h1{font-size:clamp(3rem,15vw,4.7rem)}
+ .hero-figure img{height:280px}
+ .facts{grid-template-columns:1fr}
+ .fact{padding:16px 18px}
+ .section{padding:48px 0}
+ .section-figure img{height:280px}\n .map-frame{height:270px}
+ .gallery .owner-caption{font-size:8px;letter-spacing:-.035em}
+ .cards,.gallery,.sources{grid-template-columns:1fr}
+ .gallery img{height:300px}
+ p{font-size:.94rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<header class="topbar"><div class="wrap nav"><a class="brand" href="#home">ALETAI<b>.</b></a><nav class="navlinks" id="navlinks"><a href="#overview" data-vi>Tổng quan</a><a href="#history" data-vi>Lịch sử</a><a href="#location" data-vi>Vị trí</a><a href="#science" data-vi>Khoa học</a><a href="#pattern" data-vi>Cấu trúc</a><a href="#sources" data-vi>Nguồn</a><a href="#overview" data-en>Overview</a><a href="#history" data-en>History</a><a href="#location" data-en>Location</a><a href="#science" data-en>Science</a><a href="#pattern" data-en>Structure</a><a href="#sources" data-en>Sources</a></nav><div class="navtools"><button class="lang" id="langBtn" type="button">EN / VI</button><button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button></div></div></header>
-<main id="home">
-<div class="hero"><div class="wrap" style="display:contents"><div class="hero-copy wrap"><div class="eyebrow mono" data-vi>HỒ SƠ THIÊN THẠCH · TÂN CƯƠNG, TRUNG QUỐC</div><div class="eyebrow mono" data-en>METEORITE DOSSIER · XINJIANG, CHINA</div><h1>ALETAI<span>METEORITE</span></h1><p class="hero-lead" data-vi>Aletai là tên chính thức của một nhóm các khối thiên thạch sắt có liên hệ với nhau, được tìm thấy tại Tân Cương, Trung Quốc. Hồ sơ này giới thiệu lịch sử phát hiện, phân loại và cấu trúc kim loại của chúng.</p><p class="hero-lead" data-en>Aletai is the official name for a group of related iron meteorite masses found in Xinjiang, China. This dossier explores their discovery history, classification and metallic structure.</p><div class="hero-meta"><div><strong>1898</strong><small data-vi>Năm tìm thấy</small><small data-en>Year found</small></div><div><strong>
-  <span data-vi>74 tấn</span>
-  <span data-en>74 tonnes</span>
-</strong><small data-vi>Tổng khối lượng ghi nhận</small><small data-en>Recorded total mass</small></div><div><strong>IIIE-an</strong><small data-vi>Phân loại khuyến nghị</small><small data-en>Recommended class</small></div></div><p class="disclaimer" data-vi>74 t là tổng khối lượng ghi nhận của nhiều khối, không phải một mẫu đơn lẻ.</p><p class="disclaimer" data-en>74 t is the recorded mass across multiple masses, not one single specimen.</p></div><figure class="hero-photo wrap"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aletai_(meteorite).jpg" alt="Một lát cắt thiên thạch Aletai được trưng bày tại Bảo tàng Lịch sử Tự nhiên Thiên Tân" fetchpriority="high"><figcaption class="photo-caption"><span data-vi>Mẫu cắt Aletai · Bảo tàng Lịch sử Tự nhiên Thiên Tân</span><span data-en>Aletai cut fragment · Tianjin Natural History Museum</span><a href="https://commons.wikimedia.org/wiki/File:Aletai_(meteorite).jpg" target="_blank" rel="noopener">Leiem / CC BY-SA 4.0</a></figcaption></figure></div></div>
-<section class="section white" id="overview"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">01 / OVERVIEW</div><div><h2 data-vi>Một tên gọi, <em>nhiều khối thiên thạch</em></h2><h2 data-en>One name, <em>multiple masses</em></h2><p class="intro" data-vi>Aletai không nên được hiểu là một khối đá duy nhất. Theo Meteoritical Bulletin, các khối sắt được phân tích và ghép cặp với khối Armanty; tên Aletai được dùng chính thức cho nhóm vật liệu có liên hệ này.</p><p class="intro" data-en>Aletai should not be understood as one single rock. The Meteoritical Bulletin describes iron masses chemically and petrographically paired with the Armanty iron; Aletai is the official name used for this related material.</p></div></div><div class="facts reveal"><div class="fact"><strong>1898</strong><span data-vi>Năm tìm thấy được ghi nhận</span><span data-en>Recorded year found</span></div><div class="fact"><strong>
-  <span data-vi>74 tấn</span>
-  <span data-en>74 tonnes</span>
-</strong><span data-vi>Khối lượng ghi nhận</span><span data-en>Recorded mass</span></div><div class="fact"><strong>IIIE-an</strong><span data-vi>Phân loại khuyến nghị</span><span data-en>Recommended classification</span></div><div class="fact"><strong>China</strong><span data-vi>Quốc gia</span><span data-en>Country</span></div></div><p class="disclaimer" data-vi>Nguồn: Meteoritical Bulletin Database. Cơ sở dữ liệu ghi “Observed fall: No”; 1898 là năm tìm thấy, không phải ngày quan sát thiên thạch rơi.</p><p class="disclaimer" data-en>Source: Meteoritical Bulletin Database. The entry states “Observed fall: No”; 1898 is the year found, not an observed fall date.</p></div></section>
-<section class="section light" id="history"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">02 / HISTORY</div><div><h2 data-vi>Lịch sử phát hiện & <em>danh pháp</em></h2><h2 data-en>Discovery history & <em>nomenclature</em></h2><p class="intro" data-vi>Lịch sử Aletai là quá trình nhận diện các khối thiên thạch ở nhiều địa điểm và thống nhất chúng dưới một tên chính thức.</p><p class="intro" data-en>Aletai’s history involves identifying related meteorite masses at different localities and bringing them under one official name.</p></div></div><div class="split"><div class="story reveal"><div class="timeline"><div class="event"><time>1898</time><p data-vi>Năm tìm thấy được ghi trong cơ sở dữ liệu cho thiên thạch Aletai.</p><p data-en>Recorded year found for the Aletai meteorite in the database.</p></div><div class="event"><time>27 NOV 2016</time><p data-vi>Tên Aletai được phê duyệt chính thức; các tên Armanty, Ulasitai, Xinjiang (b) và Xinjiang 008 được xử lý như tên đồng nghĩa theo lịch sử danh pháp.</p><p data-en>The name Aletai was approved; Armanty, Ulasitai, Xinjiang (b) and Xinjiang 008 were treated as historical synonyms under the nomenclature decision.</p></div><div class="event"><time>2017 · MB 105</time><p data-vi>Bài viết “Nomenclature of the Aletai (IIIE-an) iron meteorites from Xinjiang, China” công bố việc ghép cặp dựa trên phân tích hóa học và thạch học.</p><p data-en>“ Nomenclature of the Aletai (IIIE-an) iron meteorites from Xinjiang, China” documented pairing based on chemical and petrographic analyses.</p></div><div class="event"><time>03 OCT 2021</time><p data-vi>Khối lượng ghi nhận được cập nhật lên 74 tấn trong cơ sở dữ liệu.</p><p data-en>The recorded mass was revised to 74 tonnes in the database.</p></div></div></div><figure class="photo-card reveal"><img
-  class="history-image"
-  src="aletai-history.png"
-  alt="Mặt cắt thiên thạch sắt Aletai với hoa văn Widmanstätten"
-  loading="lazy"><figcaption data-vi>Ảnh tư liệu về mẫu cắt Aletai. Ảnh không đại diện cho toàn bộ các khối trong strewn field.</figcaption><figcaption data-en>Photograph of an Aletai cut fragment. It does not represent all masses across the strewn field.</figcaption></figure></div></div></section>
-<section class="section dark" id="location"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">03 / LOCATION</div><div><h2 data-vi>Tân Cương, <em>tây bắc Trung Quốc</em></h2><h2 data-en>Xinjiang, <em>northwestern China</em></h2><p class="intro" data-vi>Các khối Aletai được ghi nhận tại nhiều địa điểm trong khu vực. Tọa độ dưới đây là tọa độ khuyến nghị của vị trí phát hiện khối Armanty trong hồ sơ Meteoritical Bulletin, không phải tâm của toàn bộ vùng phân tán.</p><p class="intro" data-en>Aletai masses have been recorded at multiple localities in the region. The coordinate below is the recommended location for the Armanty mass in the Meteoritical Bulletin entry, not the centre of the entire strewn field.</p></div></div><div class="map-layout reveal"><div class="map-copy"><span class="pill" data-vi>Tọa độ khối Armanty</span><span class="pill" data-en>Armanty mass coordinates</span><div class="coords">45°52′16″N<br>90°30′17″E</div><p data-vi>Vị trí tham chiếu trong hồ sơ chính thức. Các khối Aletai tạo thành một dải phân bố Tây Bắc – Đông Nam dài khoảng 425 km theo bài công bố MB 105.</p><p data-en>Reference location in the official entry. The Aletai masses form a northwest–southeast array spanning approximately 425 km, according to MB 105.</p><a href="https://www.openstreetmap.org/?mlat=45.8711&mlon=90.5047#map=7/45.8711/90.5047" target="_blank" rel="noopener" style="color:var(--gold2)" data-vi>Mở bản đồ lớn ↗</a><a href="https://www.openstreetmap.org/?mlat=45.8711&mlon=90.5047#map=7/45.8711/90.5047" target="_blank" rel="noopener" style="color:var(--gold2)" data-en>Open full map ↗</a></div><div><iframe
-  class="map-frame"
-  title="Bản đồ vị trí khối Armanty tại Tân Cương"
-  loading="lazy"
-  src="https://maps.google.com/maps?q=45.8711,90.5047&z=7&output=embed"
-  allowfullscreen>
-</iframe><p class="map-note" data-vi>Bản đồ nền OpenStreetMap. Điểm đánh dấu là vị trí Armanty theo tọa độ được hiệu chỉnh trong hồ sơ, không phải vị trí của mọi khối Aletai.</p><p class="map-note" data-en>OpenStreetMap base map. The marker is the corrected Armanty location in the database, not the location of every Aletai mass.</p></div></div></div></section>
-<section class="section white" id="science"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">04 / SCIENCE</div><div><h2 data-vi>Hồ sơ <em>khoa học</em></h2><h2 data-en><em>Scientific</em> profile</h2><p class="intro" data-vi>Aletai được phân loại là thiên thạch sắt IIIE-an. Hồ sơ mô tả các pha kim loại chính và một số pha phụ được xác định trong mẫu nghiên cứu.</p><p class="intro" data-en>Aletai is classified as an IIIE-an iron meteorite. Its entry describes major metallic phases and several accessory phases identified in studied material.</p></div></div><div class="science-grid"><article class="science-card reveal"><span class="tag">01 / CLASSIFICATION</span><h3>Iron · IIIE-an</h3><p data-vi>Thiên thạch sắt nhóm IIIE bất thường (anomalous). Phân loại khuyến nghị trong cơ sở dữ liệu hiện hành.</p><p data-en>An anomalous member of the IIIE iron group. This is the recommended classification in the current database.</p></article><article class="science-card reveal"><span class="tag">02 / MAJOR PHASES</span><h3>Kamacite · Taenite · Plessite</h3><p data-vi>Kamacite và taenite là các pha hợp kim sắt–niken; plessite là tổ hợp vi cấu trúc gồm các pha này.</p><p data-en>Kamacite and taenite are iron–nickel alloy phases; plessite is a microstructural intergrowth involving these phases.</p></article><article class="science-card reveal"><span class="tag">03 / ACCESSORY PHASES</span><h3>Schreibersite · Troilite</h3><p data-vi>Các pha phụ được hồ sơ mô tả gồm schreibersite, daubréelite, troilite và haxonite.</p><p data-en>Accessory phases reported in the entry include schreibersite, daubréelite, troilite and haxonite.</p></article></div><div class="split" style="margin-top:38px"><div class="story reveal"><span class="mono" style="color:#9b7648">METAL ALLOY / Fe–Ni</span><h3 style="font:500 1.8rem var(--serif);margin:10px 0" data-vi>Kim loại lưu giữ lịch sử nguội chậm</h3><h3 style="font:500 1.8rem var(--serif);margin:10px 0" data-en>Metal preserves a record of slow cooling</h3><p data-vi>Trong nhiều thiên thạch sắt, cấu trúc hợp kim phản ánh quá trình nguội rất chậm bên trong thiên thể mẹ. Khi được cắt, mài và ăn mòn thích hợp, sự khác biệt giữa các pha có thể hiện ra thành hoa văn Widmanstätten.</p><p data-en>In many iron meteorites, alloy textures record extremely slow cooling inside a parent body. Cutting, polishing and etching can reveal contrasts between phases as a Widmanstätten pattern.</p></div><div class="phase-diagram reveal"><svg viewBox="0 0 520 270" role="img" aria-label="Sơ đồ khái niệm cấu trúc kamacite và taenite"><defs><pattern id="kama" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="18" height="18" fill="#8e9690"/><path d="M0 0V18" stroke="#c7c9bd" stroke-width="3"/></pattern><pattern id="tae" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#b68c57"/><path d="M0 0L14 14M14 0L0 14" stroke="#e0c18d" stroke-width="1"/></pattern></defs><rect x="15" y="15" width="490" height="210" rx="7" fill="#333a3b"/><path d="M30 185L115 35L165 35L80 185Z M145 205L250 25L292 25L187 205Z M290 210L390 30L430 30L330 210Z" fill="url(#kama)" stroke="#e1d7c4" stroke-width="2"/><path d="M105 205L205 30L245 30L145 205Z M260 205L360 30L400 30L300 205Z M400 205L490 50L505 50L420 205Z" fill="url(#tae)" opacity=".95"/><text x="25" y="250" fill="#d7b77d" font-size="12" font-family="monospace">CONCEPTUAL MICROSTRUCTURE · NOT TO SCALE</text></svg><div class="phase-labels"><span><b>Kamacite</b><br><span data-vi>pha giàu Fe hơn</span><span data-en>Fe-richer phase</span></span><span><b>Taenite</b><br><span data-vi>pha giàu Ni hơn</span><span data-en>Ni-richer phase</span></span></div></div></div></div></section>
-<section class="section dark" id="pattern"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">05 / STRUCTURE</div><div><h2 data-vi>Hoa văn <em>Widmanstätten</em></h2><h2 data-en>The <em>Widmanstätten</em> pattern</h2><p class="intro" data-vi>Hoa văn đan xen đặc trưng có thể quan sát trên bề mặt một số thiên thạch sắt sau khi cắt, mài bóng và xử lý ăn mòn. Hình bên dưới là ảnh một mẫu thiên thạch sắt khác, dùng để minh họa hiện tượng, không phải ảnh Aletai.</p><p class="intro" data-en>The characteristic intergrowth can be seen on some iron meteorites after cutting, polishing and etching. The image below shows a different iron meteorite specimen to illustrate the phenomenon; it is not an Aletai photograph.</p></div></div><div class="pattern-layout"><div class="reveal"><img class="pattern-img" src="https://commons.wikimedia.org/wiki/Special:FilePath/Iron-Meteorite_-_surface_grinding_with_Widmanst%C3%A4tten_pattern.jpg" alt="Bề mặt đã mài của một thiên thạch sắt khác cho thấy hoa văn Widmanstätten" loading="lazy"><p class="disclaimer" data-vi>Ảnh minh họa cấu trúc Widmanstätten trên một thiên thạch sắt khác; định danh mẫu trong nguồn ảnh không chắc chắn. Tác giả Ra'ike · CC BY-SA 3.0.</p><p class="disclaimer" data-en>Illustrative Widmanstätten structure on another iron meteorite; the specimen identification in the image source is uncertain. Author Ra'ike · CC BY-SA 3.0.</p></div><div class="story reveal"><span class="pill" data-vi>Ảnh thực tế · mẫu khác</span><span class="pill" data-en>Photograph · different specimen</span><h3 style="font:500 1.8rem var(--serif);margin:18px 0 10px" data-vi>Hoa văn hình thành như thế nào?</h3><h3 style="font:500 1.8rem var(--serif);margin:18px 0 10px" data-en>How does the pattern form?</h3><p data-vi>Khi hợp kim sắt–niken trong thiên thể mẹ nguội cực kỳ chậm, các dải kamacite phát triển trong nền taenite giàu niken. Tốc độ nguội rất thấp trong thời gian địa chất giúp các cấu trúc tinh thể phát triển đủ lớn để có thể quan sát sau xử lý bề mặt.</p><p data-en>As iron–nickel alloy cools extremely slowly inside a parent body, kamacite lamellae develop within nickel-rich taenite. The very low cooling rate over geological time allows crystals to grow large enough to become visible after surface treatment.</p><p class="disclaimer" data-vi>Hình vi cấu trúc trong sơ đồ phía trên chỉ mang tính khái niệm, không mô tả tỷ lệ hay hướng tinh thể thực tế của một mẫu Aletai cụ thể.</p><p class="disclaimer" data-en>The schematic microstructure above is conceptual; it does not show the actual scale or crystallographic orientation of a specific Aletai specimen.</p></div></div></div></section>
-<section class="section light" id="significance"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">06 / SIGNIFICANCE</div><div><h2 data-vi>Vì sao Aletai <em>đáng chú ý?</em></h2><h2 data-en>Why does Aletai <em>matter?</em></h2><p class="intro" data-vi>Aletai là ví dụ cho cách các nhà khoa học kết hợp địa hóa, thạch học và dữ liệu phát hiện để nhận diện những khối thiên thạch có cùng nguồn gốc.</p><p class="intro" data-en>Aletai illustrates how scientists combine geochemistry, petrography and find records to identify meteorite masses that share a common origin.</p></div></div><div class="why-grid"><article class="why reveal"><span class="num">01 / PARENT BODY</span><h3 data-vi>Dấu vết từ thiên thể mẹ</h3><h3 data-en>Clues from a parent body</h3><p data-vi>Hợp kim sắt–niken và cấu trúc tinh thể cung cấp bằng chứng để nghiên cứu quá trình phân dị và nguội đi bên trong các thiên thể nhỏ.</p><p data-en>Iron–nickel alloys and crystal textures provide evidence for differentiation and cooling inside small planetary bodies.</p></article><article class="why reveal"><span class="num">02 / METEORITE SCIENCE</span><h3 data-vi>Ghép cặp các khối thiên thạch</h3><h3 data-en>Pairing separate masses</h3><p data-vi>Phân tích hóa học và thạch học giúp xác định các khối tìm thấy ở nhiều địa điểm có quan hệ với nhau, từ đó thống nhất tên gọi khoa học.</p><p data-en>Chemical and petrographic analyses can establish relationships among masses found at different localities, supporting consistent scientific nomenclature.</p></article></div></div></section>
-<section class="section white" id="sources"><div class="wrap"><div class="section-head reveal"><div class="section-no mono">07 / REFERENCES</div><div><h2 data-vi>Nguồn dữ liệu <em>& đọc thêm</em></h2><h2 data-en>References <em>& further reading</em></h2><p class="intro" data-vi>Các dữ liệu định danh, năm tìm thấy, khối lượng và phân loại được ưu tiên lấy từ Meteoritical Society. Hình ảnh có chú thích tác giả và giấy phép tại vị trí sử dụng.</p><p class="intro" data-en>Name, year found, mass and classification data are primarily taken from the Meteoritical Society. Images are credited and licensed at their point of use.</p></div></div><div class="sources"><article class="source reveal"><small>PRIMARY DATABASE · METEORITICAL SOCIETY</small><a href="https://www.lpi.usra.edu/meteor/metbull.cfm?code=64400" target="_blank" rel="noopener">Meteoritical Bulletin — Aletai</a><p data-vi>Hồ sơ chính thức: năm tìm thấy, khối lượng, phân loại, tọa độ và ghi chú lịch sử.</p><p data-en>Official entry: year found, mass, classification, coordinates and historical notes.</p></article><article class="source reveal"><small>METEORITIC BULLETIN · NO. 105</small><a href="https://www.lpi.usra.edu/meteor/docs/mb105.pdf" target="_blank" rel="noopener">Nomenclature of the Aletai (IIIE-an) iron meteorites from Xinjiang, China</a><p data-vi>Công bố về ghép cặp các khối Aletai dựa trên phân tích hóa học và thạch học.</p><p data-en>Publication on pairing Aletai masses based on chemical and petrographic analyses.</p></article><article class="source reveal"><small>IMAGE · ALETAI SPECIMEN</small><a href="https://commons.wikimedia.org/wiki/File:Aletai_(meteorite).jpg" target="_blank" rel="noopener">Leiem — Aletai (meteorite).jpg</a><p>Wikimedia Commons · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">License</a></p></article><article class="source reveal"><small>IMAGE · WIDMANSTÄTTEN EXAMPLE</small><a href="https://commons.wikimedia.org/wiki/File:Iron-Meteorite_-_surface_grinding_with_Widmanst%C3%A4tten_pattern.jpg" target="_blank" rel="noopener">Ra'ike — Iron meteorite surface</a><p>Wikimedia Commons · CC BY-SA 3.0 · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">License</a>. Different specimen; identification uncertain.</p></article><article class="source reveal"><small>SCIENTIFIC EXPLANATION</small><a href="https://meteorites.asu.edu/iron-meteorites" target="_blank" rel="noopener">Arizona State University — Iron meteorites</a><p data-vi>Giải thích thành phần hợp kim sắt–niken và cấu trúc Widmanstätten.</p><p data-en>Explanation of iron–nickel alloys and the Widmanstätten structure.</p></article><article class="source reveal"><small>MAP DATA</small><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">OpenStreetMap</a><p data-vi>Bản đồ nền và dữ liệu địa lý hiển thị trong trang.</p><p data-en>Base map and geographic data embedded in this page.</p></article></div><p class="credits" data-vi><b>Ghi chú biên tập:</b> Nội dung phục vụ giáo dục và trưng bày. “Năm tìm thấy” không đồng nghĩa với ngày rơi được quan sát. Ảnh minh họa cấu trúc Widmanstätten không phải mẫu Aletai. Bản đồ đánh dấu vị trí Armanty, không đại diện toàn bộ vùng phân tán.</p><p class="credits" data-en><b>Editorial note:</b> This page is for education and exhibition. “Year found” is not an observed fall date. The Widmanstätten image is not an Aletai specimen. The map marks the Armanty location, not the entire strewn field.</p></div></section>
+<body class="lang-vi">
+<header class="topbar">
+ <div class="wrap nav">
+  <a class="brand" href="#home">SERICHO<span>.</span></a>
+  <nav class="navlinks" id="navlinks">
+   <a href="#overview" data-vi>Tổng quan</a><a href="#structure" data-vi>Cấu trúc</a><a href="#history" data-vi>Lịch sử</a><a href="#gallery" data-vi>Hình ảnh</a><a href="#sources" data-vi>Nguồn</a>
+   <a href="#overview" data-en>Overview</a><a href="#structure" data-en>Structure</a><a href="#history" data-en>History</a><a href="#gallery" data-en>Gallery</a><a href="#sources" data-en>Sources</a>
+  </nav>
+  <div class="navtools"><button class="lang" id="langBtn" type="button">EN / VI</button><button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button></div>
+ </div>
+</header>
+<main id="home" class="wrap">
+ <div class="hero">
+  <div>
+   <div class="eyebrow mono" data-vi>HỒ SƠ THIÊN THẠCH · KENYA, ĐÔNG PHI</div>
+   <div class="eyebrow mono" data-en>METEORITE DOSSIER · KENYA, EAST AFRICA</div>
+   <h1>Sericho <span>Pallasite</span></h1>
+   <p class="lead" data-vi>Sericho là thiên thạch đá–sắt thuộc nhóm pallasite, được tìm thấy tại miền đông Kenya năm 2016. Các tinh thể olivine màu xanh lục đến vàng cam nằm xen trong nền kim loại sắt–niken, tạo nên diện mạo đặc trưng của mẫu vật.</p>
+   <p class="lead" data-en>Sericho is a stony-iron meteorite of the pallasite group, found in eastern Kenya in 2016. Green to orange-yellow olivine crystals are embedded in an iron–nickel metal matrix, giving the specimens their distinctive appearance.</p>
+   <div class="hero-meta">
+    <div><strong>2016</strong><small data-vi>Năm tìm thấy</small><small data-en>Year found</small></div>
+    <div><strong>2.8 t</strong><small data-vi>Tổng khối lượng ghi nhận</small><small data-en>Recorded total mass</small></div>
+    <div><strong>Pallasite</strong><small data-vi>Phân loại</small><small data-en>Classification</small></div>
+   </div>
+  </div>
+  <figure class="hero-figure">
+   <img src="sericho-02-polished-slice.webp" alt="Mặt cắt đánh bóng của thiên thạch Sericho Pallasite với tinh thể olivine trong nền kim loại" fetchpriority="high">
+   <figcaption data-vi>Thiên thạch Sericho Pallasite.</figcaption>
+   <figcaption data-en>Sericho Pallasite meteorite.</figcaption>
+  </figure>
+ </div>
+ <div class="facts">
+  <div class="fact"><strong>2016</strong><span data-vi>Năm tìm thấy · Kenya</span><span data-en>Year found · Kenya</span></div>
+  <div class="fact"><strong>2.8 tấn</strong><span data-vi>Tổng khối lượng ghi nhận</span><span data-en>Recorded total mass</span></div>
+  <div class="fact"><strong>Pallasite</strong><span data-vi>Phân loại thiên thạch</span><span data-en>Meteorite classification</span></div>
+ </div>
+
+ <section class="section" id="overview">
+  <div class="section-no mono">01 / OVERVIEW</div>
+  <div class="section-content">
+   <div class="section-text">
+    <h2 data-vi>Thiên thạch <em>đá–sắt</em></h2><h2 data-en><em>Stony-iron</em> meteorite</h2>
+    <p data-vi>Pallasite là một nhóm thiên thạch đá–sắt gồm các tinh thể olivine nằm trong nền kim loại chủ yếu là hợp kim sắt–niken. Trong các lát cắt được mài bóng, olivine thường hiện lên dưới dạng hạt hoặc tinh thể trong mờ, có màu từ xanh lục đến vàng cam, tương phản với nền kim loại.</p>
+    <p data-en>Pallasites are stony-iron meteorites in which olivine crystals are set in a metal matrix dominated by iron–nickel alloy. In polished slices, olivine commonly appears as translucent grains or crystals ranging from green to orange-yellow, contrasting with the metal.</p>
+    <p data-vi>Hồ sơ chính thức ghi Sericho là pallasite, được tìm thấy tại khu vực phía tây Habaswein và phía nam làng Sericho, miền đông Kenya. Đây là thiên thạch được tìm thấy trên mặt đất, không phải một lần rơi được quan sát trực tiếp.</p>
+    <p data-en>The official record classifies Sericho as a pallasite, found west of Habaswein and south of Sericho village in eastern Kenya. It is a find, not an observed fall.</p>
+   </div>
+   <figure class="section-figure"><img src="sericho-01-whole-mass.webp" alt="Mẫu nguyên khối thiên thạch Sericho Pallasite" loading="lazy"><figcaption data-vi>Thiên thạch Sericho Pallasite.</figcaption><figcaption data-en>Sericho Pallasite meteorite.</figcaption></figure>
+  </div>
+  <div class="formation-panel">
+   <div class="formation-kicker" data-vi>EARLY SOLAR SYSTEM · 4,5–4,567 TỶ NĂM TRƯỚC</div>
+   <div class="formation-kicker" data-en>EARLY SOLAR SYSTEM · 4.5–4.567 BILLION YEARS AGO</div>
+   <h3 data-vi>Từ tinh vân Mặt Trời đến Sericho Pallasite</h3>
+   <h3 data-en>From the solar nebula to Sericho Pallasite</h3>
+   <p class="formation-intro" data-vi>Sericho lưu giữ vật liệu có nguồn gốc từ giai đoạn rất sớm của Hệ Mặt Trời. Dữ liệu bộ sưu tập Meteoriti.LV ghi tuổi xấp xỉ 4,5 tỷ năm cho Sericho. Để hiểu con số này, cần đặt nó trong bối cảnh Hệ Mặt Trời bắt đầu hình thành khoảng 4,567 tỷ năm trước.</p>
+   <p class="formation-intro" data-en>Sericho preserves material from the very early Solar System. The Meteoriti.LV collection database lists an approximate age of 4.5 billion years for Sericho. This estimate should be viewed in the context of the Solar System's beginning about 4.567 billion years ago.</p>
+   <div class="formation-steps">
+    <article class="formation-step">
+     <strong>4.567 Ga</strong>
+     <h4 data-vi>Khởi đầu Hệ Mặt Trời</h4><h4 data-en>Birth of the Solar System</h4>
+     <p data-vi>Đám mây khí và bụi sụp đổ, hình thành Mặt Trời sơ khai cùng đĩa vật chất quay quanh. Những bao thể giàu canxi–nhôm (CAIs) là các chất rắn cổ nhất đã biết trong Hệ Mặt Trời và được dùng làm mốc thời gian chuẩn.</p>
+     <p data-en>A cloud of gas and dust collapsed to form the proto-Sun and a surrounding disk. Calcium–aluminium-rich inclusions (CAIs), the oldest known Solar System solids, define the conventional time zero.</p>
+    </article>
+    <article class="formation-step">
+     <strong>+1–4 triệu năm</strong>
+     <h4 data-vi>Thiên thể mẹ nóng chảy và phân dị</h4><h4 data-en>Parent bodies heat and differentiate</h4>
+     <p data-vi>Bụi và vật chất rắn kết tụ thành các thiên thể nhỏ. Nhiệt từ sự phân rã của đồng vị phóng xạ sống ngắn, đặc biệt là nhôm-26, có thể làm nóng và phân dị một số thiên thể thành phần kim loại giàu sắt–niken và phần silicat.</p>
+     <p data-en>Dust and solids accreted into small planetary bodies. Heat from short-lived radioactive isotopes, especially aluminium-26, could melt and differentiate some bodies into iron–nickel metal and silicate portions.</p>
+    </article>
+    <article class="formation-step">
+     <strong>~4.5 Ga</strong>
+     <h4 data-vi>Tuổi xấp xỉ được ghi cho Sericho</h4><h4 data-en>Approximate age listed for Sericho</h4>
+     <p data-vi>Sericho là pallasite: tinh thể olivine nằm trong nền hợp kim sắt–niken. Một mô hình nguồn gốc của nhóm pallasite đề xuất vật liệu silicat và kim loại được trộn lẫn qua va chạm giữa các thiên thể đã phân dị.</p>
+     <p data-en>Sericho is a pallasite: olivine crystals occur in an iron–nickel alloy matrix. One origin model for pallasites proposes that silicate and metal materials were mixed during collisions between differentiated planetary bodies.</p>
+    </article>
+   </div>
+   <p class="formation-caveat" data-vi><strong>Lưu ý khoa học:</strong> Mốc 4,567 Ga là tuổi khởi đầu Hệ Mặt Trời; con số ~4,5 Ga là tuổi xấp xỉ được ghi trong cơ sở dữ liệu bộ sưu tập Meteoriti.LV, không phải phép định tuổi phóng xạ riêng được công bố trong hồ sơ Meteoritical Bulletin của Sericho. Mô hình va chạm là một giả thuyết ở cấp nhóm pallasite, chưa xác định chính xác thời điểm hay cơ chế hình thành riêng của Sericho.</p>
+   <p class="formation-caveat" data-en><strong>Scientific note:</strong> 4.567 Ga marks the beginning of the Solar System; ~4.5 Ga is an approximate age listed by the Meteoriti.LV collection database, not a specimen-specific radiometric date published in Sericho's Meteoritical Bulletin entry. The impact-mixing model is a group-level hypothesis and does not establish the precise formation time or mechanism of Sericho itself.</p>
+  </div>
+ </section>
+
+ <section class="section" id="structure">
+  <div class="section-no mono">02 / MINERALOGY</div>
+  <div class="section-content">
+   <div class="section-text">
+    <h2 data-vi>Olivine trong nền <em>Fe–Ni</em></h2><h2 data-en>Olivine in an <em>Fe–Ni</em> matrix</h2>
+    <div class="cards">
+     <article class="card"><h3>Olivine</h3><p data-vi>Khoáng vật silicat chủ đạo trong phần đá. Thành phần olivine của Sericho được báo cáo ở mức Fa<sub>12.3</sub> ± 0.1 (mol%).</p><p data-en>The principal silicate mineral. Sericho olivine is reported at Fa<sub>12.3</sub> ± 0.1 (mol%).</p></article>
+     <article class="card"><h3>Kamacite</h3><p data-vi>Pha hợp kim sắt–niken giàu sắt trong phần kim loại. Phân tích được công bố ghi nhận Ni khoảng 7.1 ± 0.6 wt.%.</p><p data-en>An iron-rich iron–nickel alloy phase in the metal. Published analysis reports about 7.1 ± 0.6 wt.% Ni.</p></article>
+    </div>
+    <p data-vi>Dữ liệu phân tích còn ghi nhận schreibersite là pha phosphide phụ. Các lát cắt Sericho có thể chứa tỷ lệ olivine lớn; một nghiên cứu mô tả mức trung bình gần 70% diện tích lát cắt.</p>
+    <p data-en>Analyses also report schreibersite as an accessory phosphide. Sericho slices can contain abundant olivine; one study describes an average close to 70 area percent in the examined slices.</p>
+    <p data-vi>Lưu ý: các tinh thể olivine vàng lục không phải là hoa văn Widmanstätten. Hoa văn Widmanstätten là cấu trúc khác trong pha kim loại của một số thiên thạch sắt; ở Sericho, cấu trúc này chỉ được ghi nhận hiếm ở các vùng giàu kim loại.</p>
+    <p data-en>Note: the yellow-green olivine crystals are not a Widmanstätten pattern. Widmanstätten is a different structure in the metallic phase of some meteorites; in Sericho it has been reported only rarely in metal-rich areas.</p>
+   </div>
+   <figure class="section-figure"><img src="sericho-03-handheld-slice.webp" alt="Mẫu lát cắt Sericho Pallasite được cầm trên tay" loading="lazy"><figcaption data-vi>Thiên thạch Sericho Pallasite.</figcaption><figcaption data-en>Sericho Pallasite meteorite.</figcaption></figure>
+  </div>
+ </section>
+
+ <section class="section" id="history">
+  <div class="section-no mono">03 / DISCOVERY</div>
+  <div class="section-content">
+   <div class="section-text">
+    <h2 data-vi>Phát hiện tại <em>Kenya</em></h2><h2 data-en>Discovery in <em>Kenya</em></h2>
+    <div class="timeline">
+     <div class="event"><time>2016</time><p data-vi>Hai anh em đang tìm lạc đà phát hiện nhiều khối đá đặc và nặng bất thường ở phía tây Habaswein và phía nam Sericho, miền đông Kenya. Vì khu vực hầu như không có đá lộ thiên, họ nghi ngờ các khối này là thiên thạch.</p><p data-en>Two brothers searching for camels found several unusually dense masses west of Habaswein and south of Sericho in eastern Kenya. With virtually no local rock outcrops, they suspected the masses were meteorites.</p></div>
+     <div class="event"><time>03 AUG 2017</time><p data-vi>Tên Sericho được phê duyệt chính thức với phân loại Pallasite trong Meteoritical Bulletin.</p><p data-en>The name Sericho was officially approved as a Pallasite in the Meteoritical Bulletin.</p></div>
+     <div class="event"><time>27 FEB 2021</time><p data-vi>Hồ sơ được hiệu chỉnh năm tìm thấy thành 2016.</p><p data-en>The database record was revised to correct the year found to 2016.</p></div>
+    </div>
+    <p data-vi>Tổng khối lượng ghi nhận là 2.8 tấn. Đây là tổng khối lượng của nhiều mảnh được ghi nhận, không phải khối lượng của một mẫu đơn lẻ.</p>
+    <p data-en>The recorded total mass is 2.8 tonnes. This is the documented total across multiple masses, not the weight of one individual specimen.</p>
+   </div>
+   <div class="map-card" aria-label="Bản đồ vị trí phát hiện thiên thạch Sericho">
+    <iframe class="map-frame" title="Bản đồ khu vực phát hiện Sericho Pallasite tại miền đông Kenya" loading="lazy"
+      src="https://maps.google.com/maps?q=1.0947667%2C39.1023056&z=8&output=embed"
+      referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <div class="map-details">
+     <div class="map-coordinate">1°05′41.16″N<br>39°06′08.30″E</div>
+     <p data-vi>Vị trí tham chiếu theo tọa độ khuyến nghị trong hồ sơ Meteoritical Bulletin. Các khối Sericho được tìm thấy ở khu vực phía tây Habaswein và phía nam làng Sericho; điểm đánh dấu không đại diện cho vị trí của mọi mảnh thiên thạch.</p>
+     <p data-en>Reference point using the recommended coordinates in the Meteoritical Bulletin. Sericho masses were found west of Habaswein and south of Sericho village; this marker does not represent the location of every meteorite mass.</p>
+     <div class="map-actions">
+      <a href="https://www.google.com/maps?q=1.0947667,39.1023056" target="_blank" rel="noopener" data-vi>Mở Google Maps ↗</a>
+      <a href="https://www.google.com/maps?q=1.0947667,39.1023056" target="_blank" rel="noopener" data-en>Open Google Maps ↗</a>
+      <a href="https://www.openstreetmap.org/?mlat=1.0947667&mlon=39.1023056#map=8/1.0947667/39.1023056" target="_blank" rel="noopener" data-vi>OpenStreetMap ↗</a>
+      <a href="https://www.openstreetmap.org/?mlat=1.0947667&mlon=39.1023056#map=8/1.0947667/39.1023056" target="_blank" rel="noopener" data-en>OpenStreetMap ↗</a>
+     </div>
+     <small data-vi>Nguồn tọa độ: Meteoritical Bulletin Database, Sericho (MB 106).</small>
+     <small data-en>Coordinate source: Meteoritical Bulletin Database, Sericho (MB 106).</small>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="section" id="gallery">
+  <div class="section-no mono">04 / SPECIMENS</div>
+  <div>
+   <h2 data-vi>Một số hình ảnh mẫu vật <em>Sericho Pallasite khác</em></h2><h2 data-en>Other <em>Sericho Pallasite</em> specimen photographs</h2>
+   <p data-vi>Một số hình ảnh mẫu vật Sericho Pallasite khác, gồm các lát cắt và mẫu vật được ghi lại dưới những điều kiện chiếu sáng khác nhau.</p>
+   <p data-en>Additional Sericho Pallasite specimen photographs, including slices and specimens photographed under different lighting conditions.</p>
+   <div class="gallery">
+    <figure><img src="sericho-04-personal-collection.webp" alt="Mảnh Sericho Pallasite có đường nét gợi liên tưởng Godzilla trong khung trưng bày" loading="lazy"><figcaption class="owner-caption" data-vi>Mảnh thiên thạch Sericho Pallasite Godzilla</figcaption><figcaption class="owner-caption" data-en>Sericho Pallasite meteorite fragment — Godzilla</figcaption><figcaption class="owner-caption personal-owner" data-vi>Bộ sưu tập cá nhân của Zeo - 207 -Tone</figcaption><figcaption class="owner-caption personal-owner" data-en>Personal collection of Zeo - 207 -Tone</figcaption></figure>
+    <figure><img src="sericho-05-under-lamp.webp" alt="Mẫu thiên thạch Sericho Pallasite được chiếu sáng dưới đèn" loading="lazy"><figcaption data-vi>Thiên thạch Sericho Pallasite.</figcaption><figcaption data-en>Sericho Pallasite meteorite.</figcaption></figure>
+    <figure><img src="sericho-06-backlit-slice.webp" alt="Lát cắt Sericho Pallasite được chiếu sáng xuyên qua các tinh thể olivine" loading="lazy"><figcaption data-vi>Thiên thạch Sericho Pallasite.</figcaption><figcaption data-en>Sericho Pallasite meteorite.</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section class="section" id="sources">
+  <div class="section-no mono">05 / REFERENCES</div>
+  <div>
+   <h2 data-vi>Nguồn dữ liệu <em>& đọc thêm</em></h2><h2 data-en>References <em>& further reading</em></h2>
+   <div class="sources">
+    <article class="source"><small>PRIMARY RECORD · METEORITICAL SOCIETY</small><a href="https://www.lpi.usra.edu/meteor/metbull.php?code=65717" target="_blank" rel="noopener">Meteoritical Bulletin — Sericho</a><p data-vi>Hồ sơ chính thức: năm tìm thấy, quốc gia, khối lượng và phân loại.</p><p data-en>Official record: year found, country, mass and classification.</p></article>
+    <article class="source"><small>METEORITE PETROGRAPHY & GEOCHEMISTRY</small><a href="https://www.meteoritestudies.com/meteorites/view/65717/sericho/" target="_blank" rel="noopener">Sericho — Meteorite Studies</a><p data-vi>Mô tả đặc điểm vật lý, thạch học, thành phần hóa học và phân loại.</p><p data-en>Physical characteristics, petrography, chemistry and classification.</p></article>
+    <article class="source"><small>COLLECTION & COMPOSITION DATA</small><a href="https://www.meteoriti.lv/en/MMM/?ar=1&id=M-SERICHO.2" target="_blank" rel="noopener">Meteoriti.LV — Sericho collection</a><p data-vi>Dữ liệu thành phần olivine, kamacite và các mẫu trong bộ sưu tập.</p><p data-en>Olivine and kamacite composition data and collection specimens.</p></article>
+    <article class="source"><small>SOLAR SYSTEM CHRONOLOGY</small><a href="https://link.springer.com/article/10.1007/s11214-024-01112-y" target="_blank" rel="noopener">The Early Solar System and Its Meteoritical Witnesses</a><p data-vi>Tổng quan về CAIs, mốc 4,567–4,568 tỷ năm và niên đại các vật liệu cổ nhất của Hệ Mặt Trời.</p><p data-en>Review of CAIs, the 4.567–4.568-billion-year time zero and the oldest Solar System materials.</p></article>
+    <article class="source"><small>EARLY SOLAR SYSTEM FORMATION</small><a href="https://iopscience.iop.org/article/10.1088/0031-8949/90/6/068001" target="_blank" rel="noopener">The formation of the solar system</a><p data-vi>Tổng quan về sự hình thành hệ hành tinh, kết tụ thiên thể nhỏ và quá trình phân dị sớm.</p><p data-en>Review of planetary-system formation, planetesimal accretion and early differentiation.</p></article>
+    <article class="source"><small>PALLASITE ORIGIN MODEL</small><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9802258/" target="_blank" rel="noopener">Isotopic evidence for pallasite formation by impact mixing</a><p data-vi>Nghiên cứu mô hình va chạm trộn vật liệu olivine và kim loại trong giai đoạn đầu của Hệ Mặt Trời.</p><p data-en>Study of an impact-mixing model for olivine and metal in the early Solar System.</p></article>
+   </div>
+   <p class="note" data-vi>Biên tập khoa học: khối lượng 2.8 tấn là tổng khối lượng ghi nhận trong cơ sở dữ liệu, không phải khối lượng một mẫu. “Năm tìm thấy” không đồng nghĩa với ngày rơi được quan sát.</p>
+   <p class="note" data-en>Editorial note: 2.8 tonnes is the recorded total mass, not the mass of one specimen. “Year found” is not an observed fall date.</p>
+  </div>
+ </section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="#home">ALETAI<b>.</b></a><div data-vi>Hồ sơ thiên thạch số · Song ngữ Việt–Anh</div><div data-en>Digital meteorite dossier · Vietnamese–English</div></div><div>
-  © <span id="year"></span> · DIGITAL GEOLOGICAL EXHIBIT
-  · <span style="color:var(--gold2)">Zeo-207-Tone</span>
-</div></div></footer>
+<footer class="footer">© <span id="year"></span> · DIGITAL GEOLOGICAL EXHIBIT · <span>Zeo-207-Tone</span></footer>
 <script>
-const langBtn=document.getElementById('langBtn');function setLang(en){document.body.classList.toggle('en',en);document.documentElement.lang=en?'en':'vi';langBtn.textContent=en?'VI / EN':'EN / VI';try{localStorage.setItem('aletai-lang',en?'en':'vi')}catch(e){}}let saved='vi';try{saved=localStorage.getItem('aletai-lang')||'vi'}catch(e){}setLang(saved==='en');langBtn.addEventListener('click',()=>setLang(!document.body.classList.contains('en')));document.getElementById('year').textContent=new Date().getFullYear();const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'))}
+const langBtn=document.getElementById('langBtn');
+function setLang(en){
+ document.body.classList.toggle('lang-en',en);
+ document.body.classList.toggle('lang-vi',!en);
+ document.documentElement.lang=en?'en':'vi';
+ langBtn.textContent=en?'VI / EN':'EN / VI';
+}
+langBtn.addEventListener('click',()=>setLang(!document.body.classList.contains('lang-en')));
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
 </script>
 </body></html>
